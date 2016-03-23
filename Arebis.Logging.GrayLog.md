@@ -8,7 +8,7 @@ using the UDP protocol. The implementation sends messages by GZIP compressing th
 and chuncking them if needed, according to the specifications of the Graylog Extended
 Log Format (GELF).
 
-This documentation: 
+This documentation: https://github.com/codetuner/Arebis.Common/wiki/Arebis.Logging.GrayLog
 
 NuGet package: https://www.nuget.org/packages/Arebis.Logging.GrayLog/
 
